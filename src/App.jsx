@@ -54,9 +54,7 @@ function ItemDetail({ item, onClose }) {
         <strong>Name:</strong> {title}
       </p>
       {item.price !== undefined && item.price !== null && (
-        <p>
-          <strong>Price:</strong> ${item.price}
-        </p>
+        <p>${item.price}</p>
       )}
       {item.description && (
         <p>
@@ -111,14 +109,14 @@ function AddItemForm({ onAdd, submitting }) {
         />
       </div>
       <div style={{ marginBottom: "0.5rem" }}>
-        <label htmlFor="item-price">Price: </label>
+        <label htmlFor="item-price">Amount: </label>
         <input
           id="item-price"
           type="number"
           step="any"
           value={price}
           onChange={(e) => setPrice(e.target.value)}
-          placeholder="Price"
+          placeholder="Amount"
         />
       </div>
       <div style={{ marginBottom: "0.5rem" }}>
